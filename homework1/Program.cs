@@ -1,2 +1,32 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using homework1.task1;
+using homework1.task2;
+
+internal class Program
+{
+    private static void Main(string[] args)
+    {
+        //task1
+        Console.WriteLine("*************task1\n");
+
+        DefineVariable defineVariable = new DefineVariable();
+
+        Console.WriteLine($"The age is: {defineVariable.Age}");
+
+        Console.WriteLine(defineVariable.WellcomMessage);
+
+        Console.WriteLine();
+
+        //task2
+        Console.WriteLine("*************task2\n");
+
+        User user = new User();
+
+        user.getUserInfo();
+
+        user.printUser();
+
+        Console.WriteLine();
+
+
+    }
+}
