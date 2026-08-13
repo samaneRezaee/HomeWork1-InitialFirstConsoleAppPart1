@@ -1,5 +1,6 @@
 ﻿using homework1.task1;
 using homework1.task2;
+using homework1.task3;
 
 internal class Program
 {
@@ -26,6 +27,12 @@ internal class Program
         user.printUser();
 
         Console.WriteLine();
+
+        //task3
+        Console.WriteLine("*************task3\n");
+
+        GessNumber gessNumber = new GessNumber();
+        gessNumber.gessNum();
 
 
     }
