@@ -1,6 +1,7 @@
 ﻿using homework1.task1;
 using homework1.task2;
 using homework1.task3;
+using homework1.task4;
 
 internal class Program
 {
@@ -33,6 +34,12 @@ internal class Program
 
         GessNumber gessNumber = new GessNumber();
         gessNumber.GessNum();
+
+
+        //task4
+        Console.WriteLine("*************task4\n");
+        GussWord gussWord = new GussWord();
+        gussWord.StartGame();
 
 
     }
