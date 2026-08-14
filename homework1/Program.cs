@@ -22,9 +22,9 @@ internal class Program
 
         User user = new User();
 
-        user.getUserInfo();
+        user.GetUserInfo();
 
-        user.printUser();
+        user.PrintUser();
 
         Console.WriteLine();
 
@@ -32,7 +32,7 @@ internal class Program
         Console.WriteLine("*************task3\n");
 
         GessNumber gessNumber = new GessNumber();
-        gessNumber.gessNum();
+        gessNumber.GessNum();
 
 
     }

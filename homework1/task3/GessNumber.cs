@@ -21,14 +21,14 @@ namespace homework1.task3
 
         //to take user's gess
 
-        private void takeNumber()
+        private void TakeNumber()
         {
             Console.WriteLine("Enter a number between 1 to 10: ");
             inputNumber = int.Parse(Console.ReadLine());
         }
 
         //to check input is equel by result
-        public void gessNum()
+        public void GessNum()
         {
 
             while (true)
@@ -36,7 +36,7 @@ namespace homework1.task3
 
                 for (int i = 1; i <= 5; i++)
                 {
-                    takeNumber();
+                    TakeNumber();
 
                     if (inputNumber == result)
                     {
