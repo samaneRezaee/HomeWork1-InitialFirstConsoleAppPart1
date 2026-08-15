@@ -2,6 +2,7 @@
 using homework1.task2;
 using homework1.task3;
 using homework1.task4;
+using homework1.task5;
 
 internal class Program
 {
@@ -40,6 +41,12 @@ internal class Program
         Console.WriteLine("*************task4\n");
         GussWord gussWord = new GussWord();
         gussWord.StartGuss();
+
+        //task5
+        Console.WriteLine("*************task5\n");
+        OddNumber oddNumber = new OddNumber();
+        oddNumber.FindOddNumber(oddNumber.TakeInputNum());
+
 
 
     }
