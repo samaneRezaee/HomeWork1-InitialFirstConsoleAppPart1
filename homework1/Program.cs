@@ -39,7 +39,7 @@ internal class Program
         //task4
         Console.WriteLine("*************task4\n");
         GussWord gussWord = new GussWord();
-        gussWord.StartGame();
+        gussWord.StartGuss();
 
 
     }

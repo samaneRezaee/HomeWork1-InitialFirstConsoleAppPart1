@@ -41,7 +41,7 @@ namespace homework1.task3
                     if (inputNumber == result)
                     {
                         Console.WriteLine("Congratulation! you enter the correct number.");
-                        return;
+                        return;//break method
                     }
                 }
 

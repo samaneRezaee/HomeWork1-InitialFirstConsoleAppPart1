@@ -15,7 +15,7 @@ namespace homework1.task4
         public string SecretWord { get { return secretWord; } }
         public string InputWord { get { return inputWord; } set { inputWord = value; } }
 
-        public void StartGame()
+        public void StartGuss()
         {
             int tryCount = 0;
             bool guessIsCorrect = false;
