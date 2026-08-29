@@ -2,11 +2,11 @@
 
 namespace homework1.task3
 {
-    public class GessNumber
+    public class GuessNumber
     {
         private const int result = 6;
         private int inputNumber;
-        public GessNumber() { }
+        public GuessNumber() { }
         public int InputNumber
         {
             get { return inputNumber; }
@@ -14,7 +14,7 @@ namespace homework1.task3
         }
 
 
-        //to take user's gess
+        //to take user's guss
 
         private void TakeNumber()
         {
@@ -23,7 +23,7 @@ namespace homework1.task3
         }
 
         //to check input is equel by result
-        public void GessNum()
+        public void GuessNum()
         {
 
             while (true)

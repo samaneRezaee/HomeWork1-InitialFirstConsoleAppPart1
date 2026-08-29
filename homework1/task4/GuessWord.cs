@@ -2,12 +2,12 @@
 
 namespace homework1.task4
 {
-    public class GussWord
+    public class GuessWord
     {
         private string secretWord = "CSharp";
         private string inputWord;
 
-        public GussWord() { }
+        public GuessWord() { }
         public string SecretWord { get { return secretWord; } }
         public string InputWord { get { return inputWord; } set { inputWord = value; } }
 

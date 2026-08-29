@@ -15,7 +15,7 @@ internal class Program
 
         Console.WriteLine($"The age is: {defineVariable.Age}");
 
-        Console.WriteLine(defineVariable.WellcomMessage);
+        Console.WriteLine(defineVariable.WellcomeMessage);
 
         Console.WriteLine();
 
@@ -33,14 +33,14 @@ internal class Program
         //task3
         Console.WriteLine("*************task3\n");
 
-        GessNumber gessNumber = new GessNumber();
-        gessNumber.GessNum();
+        GuessNumber guessNumber = new GuessNumber();
+        guessNumber.GuessNum();
 
 
         //task4
         Console.WriteLine("*************task4\n");
-        GussWord gussWord = new GussWord();
-        gussWord.StartGuss();
+        GuessWord guessWord = new GuessWord();
+        guessWord.StartGuss();
 
         //task5
         Console.WriteLine("*************task5\n");
